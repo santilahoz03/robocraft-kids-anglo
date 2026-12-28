@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>100 Creative Activities for Curious Kids · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>100 Creative Activities for Curious Kids</h1>
+    <p class="sub">Screen-free activity ideas across art, science, nature, games and storytelling — for the days between builds.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>How to use this list</h2><p>These are not robotics projects — they're screen-free activities for the days in between builds, or for siblings and friends who want to join in a different way. Pick whatever fits the day: five minutes or a whole afternoon.</p></div>
+<div class="section"><h2>Rainy-Day Builds</h2><ul class="flat-list two-col">
+<li><b>1.</b> Build a blanket-and-chair fort with a flashlight "control panel" taped inside</li>
+<li><b>2.</b> Make a cardboard puppet theater and put on a 5-minute show</li>
+<li><b>3.</b> Create a marble run down the stairs using tape and paper tubes</li>
+<li><b>4.</b> Build the tallest free-standing tower possible from cups, then test it with a desk fan</li>
+<li><b>5.</b> Design a board game from scratch using a shoebox lid and bottle caps as pieces</li>
+<li><b>6.</b> Build a pillow obstacle course and time each other crossing it</li>
+<li><b>7.</b> Make a cardboard arcade machine with a ball-toss target game</li>
+<li><b>8.</b> Build a Rube Goldberg chain reaction using 5 household objects</li>
+<li><b>9.</b> Create a paper roller coaster for a marble using tape and cardstock</li>
+<li><b>10.</b> Build a pulley system to send snacks from one room to another</li>
+</ul></div>
+<div class="section"><h2>Outdoor & Nature</h2><ul class="flat-list two-col">
+<li><b>11.</b> Go on a scavenger hunt for 5 different leaf shapes and sketch each one</li>
+<li><b>12.</b> Build a bug hotel from twigs, pinecones and a small box</li>
+<li><b>13.</b> Make a sundial out of a stick and stones, then check it every hour</li>
+<li><b>14.</b> Build a dam across a small puddle or stream with rocks and mud</li>
+<li><b>15.</b> Collect rocks and sort them by size, color, and texture</li>
+<li><b>16.</b> Make nature-themed chalk art on the sidewalk or driveway</li>
+<li><b>17.</b> Build a simple bird feeder from a pinecone, peanut butter and birdseed</li>
+<li><b>18.</b> Fly a kite and chart how wind speed changes how high it goes</li>
+<li><b>19.</b> Plant a seed in a cup and keep a daily growth log with drawings</li>
+<li><b>20.</b> Build a shadow-tracking chart by tracing your shadow at three different times of day</li>
+</ul></div>
+<div class="section"><h2>Art & Craft</h2><ul class="flat-list two-col">
+<li><b>21.</b> Make a collage robot entirely out of recycled materials</li>
+<li><b>22.</b> Paint rocks to look like ladybugs, robots, or planets</li>
+<li><b>23.</b> Fold an entire fleet of paper airplanes and test which design flies farthest</li>
+<li><b>24.</b> Make a friendship bracelet using embroidery floss</li>
+<li><b>25.</b> Create a comic strip about a robot's first day at school</li>
+<li><b>26.</b> Design and decorate a cardboard mask of an invented creature</li>
+<li><b>27.</b> Make salt-dough models of the planets and paint them</li>
+<li><b>28.</b> Create a piece of string art using nails (or pins) and colored thread on a board</li>
+<li><b>29.</b> Build a diorama of an underwater, jungle, or space scene in a shoebox</li>
+<li><b>30.</b> Design a family crest or personal logo and draw it on fabric or paper</li>
+</ul></div>
+<div class="section"><h2>Kitchen Science & Cooking</h2><ul class="flat-list two-col">
+<li><b>31.</b> Make homemade butter by shaking cream in a jar until it separates</li>
+<li><b>32.</b> Grow rock candy crystals from sugar and string over a week</li>
+<li><b>33.</b> Bake no-knead bread and watch the dough rise over a few hours</li>
+<li><b>34.</b> Make a volcano out of baking soda and vinegar in a cup of sand</li>
+<li><b>35.</b> Create colorful layered density drinks using syrup, water, and oil</li>
+<li><b>36.</b> Decorate cookies as a team, each person responsible for one design element</li>
+<li><b>37.</b> Make homemade ice cream in a bag by shaking it in ice and salt</li>
+<li><b>38.</b> Grow your own sprouts in a jar on the windowsill and taste-test them in a week</li>
+<li><b>39.</b> Build an edible structure out of toothpicks and marshmallows, then test its strength</li>
+<li><b>40.</b> Make frozen fruit pops and predict which flavor freezes fastest</li>
+</ul></div>
+<div class="section"><h2>Games & Challenges</h2><ul class="flat-list two-col">
+<li><b>41.</b> Host a family trivia night with questions you write yourselves</li>
+<li><b>42.</b> Play "Minute to Win It" style challenges using household objects</li>
+<li><b>43.</b> Set up an indoor scavenger hunt with riddle clues leading room to room</li>
+<li><b>44.</b> Have a paper airplane distance contest with a measuring tape and a logbook</li>
+<li><b>45.</b> Play charades using only robot and invention-themed words</li>
+<li><b>46.</b> Build the tallest spaghetti-and-marshmallow tower in 18 minutes, like real engineering teams do</li>
+<li><b>47.</b> Set up a balloon volleyball tournament over a string</li>
+<li><b>48.</b> Create an obstacle course and time runs with a stopwatch</li>
+<li><b>49.</b> Play "guess the object" by touch only, inside a paper bag</li>
+<li><b>50.</b> Host a family talent show with at least one invented talent</li>
+</ul></div>
+<div class="section"><h2>Writing & Storytelling</h2><ul class="flat-list two-col">
+<li><b>51.</b> Write a short comic about an invention that solves a problem at home</li>
+<li><b>52.</b> Keep an "invention journal" where every page starts with "What if..."</li>
+<li><b>53.</b> Write instructions for a made-up machine, then have someone else try to build it from the instructions alone</li>
+<li><b>54.</b> Invent a superhero whose power comes from a simple machine (lever-strength, pulley-speed, etc.)</li>
+<li><b>55.</b> Write a letter to your future self about what you want to build next</li>
+<li><b>56.</b> Create a choose-your-own-adventure story about exploring a robot factory</li>
+<li><b>57.</b> Keep a project logbook: sketch the idea, list materials, record what happened</li>
+<li><b>58.</b> Write a silly instruction manual for how NOT to use a household object</li>
+<li><b>59.</b> Interview a family member about something they built or fixed and write it up</li>
+<li><b>60.</b> Invent a new holiday celebrating curiosity and write its traditions</li>
+</ul></div>
+<div class="section"><h2>Math & Logic</h2><ul class="flat-list two-col">
+<li><b>61.</b> Estimate how many of a small object (paperclips, coins) fill a jar, then count to check</li>
+<li><b>62.</b> Build a pattern using blocks or LEGO and have someone else continue it</li>
+<li><b>63.</b> Time how long it takes to complete a task, then try to beat your own record</li>
+<li><b>64.</b> Measure every door in the house and rank them from tallest to shortest</li>
+<li><b>65.</b> Play a simple strategy game like tic-tac-toe, then try to find an unbeatable strategy</li>
+<li><b>66.</b> Create a bar graph of favorite colors by asking 10 family members or friends</li>
+<li><b>67.</b> Solve a jigsaw puzzle against the clock and graph your time across attempts</li>
+<li><b>68.</b> Build with blocks following a budget ("you only have 20 pieces") to practice constraints</li>
+<li><b>69.</b> Measure and compare the circumference of different round objects using string</li>
+<li><b>70.</b> Design a simple maze on paper and time how long it takes someone to solve it</li>
+</ul></div>
+<div class="section"><h2>Music & Sound</h2><ul class="flat-list two-col">
+<li><b>71.</b> Build homemade instruments from rubber bands, boxes and bottles, then form a band</li>
+<li><b>72.</b> Record everyday sounds and guess what they are as a game</li>
+<li><b>73.</b> Make a rain stick from a cardboard tube, rice, and nails</li>
+<li><b>74.</b> Create a rhythm using only body percussion (clapping, stomping, snapping)</li>
+<li><b>75.</b> Fill glasses with different water levels and play a tune by tapping them</li>
+<li><b>76.</b> Make a kazoo from a comb and tissue paper</li>
+<li><b>77.</b> Write a short jingle about your favorite invention</li>
+<li><b>78.</b> Build a simple string telephone and test how far apart it still works</li>
+<li><b>79.</b> Create a "found sound" orchestra using only kitchen objects</li>
+<li><b>80.</b> Learn and perform a simple hand-clapping game with a partner</li>
+</ul></div>
+<div class="section"><h2>Community & Family</h2><ul class="flat-list two-col">
+<li><b>81.</b> Interview a grandparent about a gadget they used growing up that doesn't exist anymore</li>
+<li><b>82.</b> Organize a neighborhood toy or book swap</li>
+<li><b>83.</b> Build a small free library box for the front yard</li>
+<li><b>84.</b> Write thank-you notes using a hand-drawn illustration for each person</li>
+<li><b>85.</b> Plan and host a themed family game night once a month</li>
+<li><b>86.</b> Create a family time capsule with predictions to open in one year</li>
+<li><b>87.</b> Make care packages for a local shelter using simple craft supplies</li>
+<li><b>88.</b> Teach a younger sibling or cousin one of your favorite builds, step by step</li>
+<li><b>89.</b> Start a weekly "show and tell" where everyone presents something they made</li>
+<li><b>90.</b> Plan a simple family scavenger hunt with homemade clues around the house</li>
+</ul></div>
+<div class="section"><h2>Big Projects (multi-day)</h2><ul class="flat-list two-col">
+<li><b>91.</b> Build a full cardboard city with roads, buildings, and a working traffic light</li>
+<li><b>92.</b> Design and build a pet habitat upgrade (a maze, hideaway, or feeder) for a real or imaginary pet</li>
+<li><b>93.</b> Create a stop-motion animation using toys and a phone camera</li>
+<li><b>94.</b> Design a full board game, playtest it with family, and revise the rules</li>
+<li><b>95.</b> Build a weather station using a simple rain gauge, wind sock, and thermometer, and log data for a week</li>
+<li><b>96.</b> Plan and build a backyard fort with a floor plan drawn first</li>
+<li><b>97.</b> Create an illustrated encyclopedia of 10 inventions your kid finds interesting</li>
+<li><b>98.</b> Build a scale model of your own bedroom out of cardboard, measuring everything first</li>
+<li><b>99.</b> Design and run a week-long "invention challenge" with a different build each day</li>
+<li><b>100.</b> Put together a family-made video tour showcasing every project built this year</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Pick one activity from a category your kid hasn't tried yet and set a timer for 20 minutes to start.</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

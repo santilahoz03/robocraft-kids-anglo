@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>82 Amazing Engineering Facts · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>82 Amazing Engineering Facts</h1>
+    <p class="sub">Real facts about machines, electricity, flight and the engineers who figured it all out — one a day keeps curiosity going.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>How to use this list</h2><p>One fact a day is plenty &mdash; read it out loud before or after a build session. Many connect directly to a project in your Main Project Library, so look for the ones that match what you just built.</p></div>
+<div class="section"><h2>Simple Machines</h2><ul class="flat-list two-col">
+<li><b>1.</b> A lever only needs a bar and a fixed point (a fulcrum) to multiply force — it's the oldest simple machine, used since the Stone Age.</li>
+<li><b>2.</b> A wheelbarrow is a lever, not just a vehicle with wheels — the wheel acts as the fulcrum.</li>
+<li><b>3.</b> Scissors are actually two levers joined at a pivot, working together.</li>
+<li><b>4.</b> A ramp (inclined plane) lets you move a heavy object using less force over a longer distance — the ancient Egyptians likely used ramps to help build the pyramids.</li>
+<li><b>5.</b> A screw is really just an inclined plane wrapped around a cylinder.</li>
+<li><b>6.</b> A doorknob is a wheel-and-axle machine: a small turn of the big knob creates a bigger turning force on the thin shaft inside.</li>
+<li><b>7.</b> Pulleys can let one person lift weight far heavier than their own body — sailors used block-and-tackle pulley systems to raise ship sails.</li>
+<li><b>8.</b> A wedge is two inclined planes back to back — an axe head and a doorstop are both wedges.</li>
+<li><b>9.</b> Gears change speed and force by changing size: a small gear turning a big gear moves slower but pushes harder.</li>
+<li><b>10.</b> The Archimedes screw, invented over 2,200 years ago, is still used today to move water and even grain in some factories.</li>
+</ul></div>
+<div class="section"><h2>Electricity & Circuits</h2><ul class="flat-list two-col">
+<li><b>11.</b> Electricity always needs a complete loop (a circuit) to flow — break the loop anywhere and everything stops.</li>
+<li><b>12.</b> Copper is used in almost all wiring because it conducts electricity extremely well and doesn't cost as much as silver, which conducts even better.</li>
+<li><b>13.</b> A short circuit happens when electricity finds a path with very little resistance — that's why it can heat up fast.</li>
+<li><b>14.</b> LEDs were first invented in 1962 and only produced red light — blue LEDs weren't commercially possible until the 1990s.</li>
+<li><b>15.</b> A battery doesn't actually store electricity — it stores chemical energy and converts it to electrical energy as it's used.</li>
+<li><b>16.</b> The first practical light bulb used a carbon filament that could glow for over 1,200 hours.</li>
+<li><b>17.</b> A circuit breaker and a fuse do the same job — stopping too much current — but a breaker can be reset, while a fuse has to be replaced.</li>
+<li><b>18.</b> Static electricity is actually the same kind of electricity that powers a flashlight — it's just not flowing through a circuit.</li>
+<li><b>19.</b> A motor and a generator are nearly the same machine running in opposite directions: one turns electricity into motion, the other turns motion into electricity.</li>
+<li><b>20.</b> The first electric motor is credited to Michael Faraday, who demonstrated one in 1821.</li>
+</ul></div>
+<div class="section"><h2>Robots & Automation</h2><ul class="flat-list two-col">
+<li><b>21.</b> The word "robot" comes from the Czech word "robota," meaning forced labor — it first appeared in a 1920 play.</li>
+<li><b>22.</b> The first industrial robot, called Unimate, started working on a General Motors assembly line in 1961.</li>
+<li><b>23.</b> A thermostat is one of the simplest forms of automation — it senses temperature and automatically turns heating or cooling on and off.</li>
+<li><b>24.</b> Many robots don't look humanoid at all — most robots in the world today are robotic arms on factory floors.</li>
+<li><b>25.</b> A sensor is just a part that turns something physical (light, touch, sound) into an electrical signal a circuit can react to.</li>
+<li><b>26.</b> The Mars rovers are technically robots — they sense their environment and make some decisions without a human controlling every move.</li>
+<li><b>27.</b> A simple photoresistor can make a light turn on automatically at night — the same basic idea used in streetlights worldwide.</li>
+<li><b>28.</b> Automation doesn't require a computer — a mechanical mousetrap is a simple automated machine with no electronics at all.</li>
+<li><b>29.</b> Honeybees build hexagon-shaped honeycomb because that shape uses the least wax to store the most honey — engineers still copy this shape for strength today.</li>
+<li><b>30.</b> A line-following robot uses the difference between light and dark surfaces to steer itself, without ever "seeing" an image.</li>
+</ul></div>
+<div class="section"><h2>Flight & Motion</h2><ul class="flat-list two-col">
+<li><b>31.</b> A paper airplane flies because of the same four forces (lift, weight, thrust, drag) that keep a passenger jet in the air.</li>
+<li><b>32.</b> The Wright brothers' first powered flight in 1903 lasted only 12 seconds and covered about 120 feet — shorter than a modern airliner's wingspan.</li>
+<li><b>33.</b> A balloon-powered car moves because of Newton's third law: the air rushing out one way pushes the car the other way.</li>
+<li><b>34.</b> Gears let a bicycle rider pedal at a comfortable speed no matter how fast the wheels are actually spinning.</li>
+<li><b>35.</b> A gyroscope resists being tipped over because of a property called angular momentum — it's the same reason a spinning top stays upright.</li>
+<li><b>36.</b> Friction isn't always bad — without it, wheels would just spin in place and never move a car forward.</li>
+<li><b>37.</b> Bernoulli's principle, which explains how airplane wings create lift, also explains why a shower curtain gets pulled inward.</li>
+<li><b>38.</b> A pendulum takes the same amount of time to swing back and forth no matter how wide the swing is — only its length changes the timing.</li>
+<li><b>39.</b> Rockets work in the vacuum of space because they don't push against air — they push against their own exhaust, following Newton's third law.</li>
+<li><b>40.</b> A rubber band stores energy when stretched and releases it as motion when let go — the same principle used in a slingshot or catapult.</li>
+</ul></div>
+<div class="section"><h2>Materials & Structures</h2><ul class="flat-list two-col">
+<li><b>41.</b> Cardboard is strong for its weight because of its corrugated (wavy) inner layer, which resists bending in multiple directions.</li>
+<li><b>42.</b> Triangles are the strongest simple shape in construction because, unlike squares, their angles can't shift without a side breaking.</li>
+<li><b>43.</b> The Eiffel Tower is built almost entirely from wrought iron triangular trusses — the same shape used in many popsicle-stick bridges.</li>
+<li><b>44.</b> Adding weight to the base of a tall structure, not the top, is one of the simplest ways to keep it from tipping over.</li>
+<li><b>45.</b> Hot glue is strong because it cools and hardens fast, but it's weaker than wood glue once fully cured — wood glue just takes longer to dry.</li>
+<li><b>46.</b> A dome shape spreads weight evenly in all directions, which is why eggshells can hold surprising weight without cracking.</li>
+<li><b>47.</b> Honeycomb-patterned cardboard (used in some packaging) is stronger per gram than solid cardboard of the same weight.</li>
+<li><b>48.</b> Bridges use expansion joints — small gaps — because materials like metal expand slightly in heat and need room to do so safely.</li>
+<li><b>49.</b> A wider base always makes a structure more stable, which is why a pyramid shape resists tipping better than a tall thin tower.</li>
+<li><b>50.</b> Velcro was invented after a Swiss engineer in 1941 examined burdock burrs stuck to his dog's fur under a microscope.</li>
+</ul></div>
+<div class="section"><h2>Famous Inventors & History</h2><ul class="flat-list two-col">
+<li><b>51.</b> Leonardo da Vinci sketched designs for a mechanical knight, a parachute, and a flying machine centuries before any of them were actually built.</li>
+<li><b>52.</b> Nikola Tesla and Thomas Edison both worked on electrical systems, but championed two different types of current: AC and DC.</li>
+<li><b>53.</b> Katherine Johnson, a NASA mathematician, hand-calculated the flight trajectories used in early American spaceflights.</li>
+<li><b>54.</b> The first practical typewriter, patented in 1868, originally arranged keys alphabetically before the QWERTY layout was adopted to reduce jams.</li>
+<li><b>55.</b> Garrett Morgan, an inventor in the early 1900s, patented an early three-position traffic signal that is still the basis for traffic lights today.</li>
+<li><b>56.</b> Hedy Lamarr, better known as a film actress, co-invented a radio frequency-hopping technique in 1942 that later influenced Wi-Fi and Bluetooth technology.</li>
+<li><b>57.</b> The first computer "bug" was literally a moth found stuck in a relay of the Harvard Mark II computer in 1947.</li>
+<li><b>58.</b> Elijah McCoy, a mechanical engineer, invented an automatic lubricating device for steam engines so effective that people began asking for "the real McCoy."</li>
+<li><b>59.</b> Mary Anderson patented the windshield wiper in 1903, years before most cars even had windshields.</li>
+<li><b>60.</b> The LEGO brick's current interlocking design was patented in 1958 and is still compatible with bricks made that same year.</li>
+</ul></div>
+<div class="section"><h2>Science of Problem-Solving</h2><ul class="flat-list two-col">
+<li><b>61.</b> Engineers call a first attempt a "prototype" on purpose — it's expected to be imperfect so it can be tested and improved.</li>
+<li><b>62.</b> NASA's engineering teams often build and test several versions of the same part before choosing a final design — the same idea behind trying multiple fixes on a stuck project.</li>
+<li><b>63.</b> The scientific method — observe, guess, test, check — is the exact same loop used to troubleshoot almost any broken circuit or machine.</li>
+<li><b>64.</b> Many inventions, including the microwave oven, were discovered by accident while engineers were testing something else entirely.</li>
+<li><b>65.</b> "Fail fast" is a real engineering strategy: testing small ideas quickly, even if some fail, finds the right answer faster than one slow, perfect attempt.</li>
+<li><b>66.</b> A single loose wire is one of the most common reasons any electronics project stops working — professional engineers check connections first too.</li>
+<li><b>67.</b> Redundancy — having a backup part ready — is a real engineering principle used in everything from bridges to spacecraft.</li>
+<li><b>68.</b> Engineers often test to failure on purpose: breaking something intentionally to learn exactly how strong it really is.</li>
+<li><b>69.</b> A blueprint got its name from an old copying process that printed white lines on a blue background — today's digital drawings keep the name out of habit.</li>
+<li><b>70.</b> Wind tunnels let engineers test how air flows around a car or plane shape long before building the real, full-size version.</li>
+<li><b>71.</b> 3D printing works by adding material layer by layer, which is why it's also called "additive manufacturing."</li>
+<li><b>72.</b> A checklist, like the one pilots use before every flight, is one of the simplest tools engineers use to prevent avoidable mistakes.</li>
+</ul></div>
+<div class="section"><h2>Water, Air & Pressure</h2><ul class="flat-list two-col">
+<li><b>73.</b> A syringe-powered hydraulic arm works because liquid barely compresses — pushing one syringe reliably pushes the connected one.</li>
+<li><b>74.</b> Air has weight and pushes on everything around it — that air pressure is what makes a suction cup stick.</li>
+<li><b>75.</b> A hovercraft rides on a cushion of air, which is why it can glide over water, sand, or ice with almost no friction.</li>
+<li><b>76.</b> Pneumatic tools (ones powered by compressed air) are used in real construction and factory work for the same reason they're fun in toy builds: air pressure delivers a lot of force quickly.</li>
+<li><b>77.</b> A water wheel converts the energy of moving water into spinning motion — the same basic idea still generates electricity at hydroelectric dams today.</li>
+</ul></div>
+<div class="section"><h2>Light & Sound</h2><ul class="flat-list two-col">
+<li><b>78.</b> Sound travels about four times faster through water than through air.</li>
+<li><b>79.</b> A piezo buzzer makes noise by rapidly bending a small ceramic disc thousands of times per second.</li>
+<li><b>80.</b> Color-changing LEDs usually contain three tiny lights (red, green, blue) inside one bulb, blended to create other colors.</li>
+<li><b>81.</b> Morse code uses only two signal lengths (short and long) to represent every letter of the alphabet — it was one of the first long-distance digital communication systems, dating to the 1830s&ndash;40s.</li>
+<li><b>82.</b> A theremin, one of the first electronic musical instruments, is played without ever touching it — the performer's hand position changes an electrical field.</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Pick one fact tonight and ask your kid which project in the Main Project Library it connects to best.</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

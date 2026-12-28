@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Problem-Solving Guide · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>The Problem-Solving Guide</h1>
+    <p class="sub">How to think like an engineer when a build doesn't work the first time — for parents and kids alike.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>The 4-step loop engineers actually use</h2>
+<ol class="steps">
+<li><span class="step-num">1</span><div class="step-body"><strong>Observe</strong><p>What is it actually doing right now? Not what it's supposed to do &mdash; what's really happening. "The wheel spins but the car doesn't move."</p></div></li>
+<li><span class="step-num">2</span><div class="step-body"><strong>Guess why</strong><p>Pick ONE possible cause. "Maybe the wheel is spinning but not touching the ground."</p></div></li>
+<li><span class="step-num">3</span><div class="step-body"><strong>Test it</strong><p>Change only that one thing and see what happens. Changing five things at once means you'll never know which fix worked.</p></div></li>
+<li><span class="step-num">4</span><div class="step-body"><strong>Decide</strong><p>Did it help? Keep it. Didn't help? Undo it and guess again. This loop is the entire scientific method, scaled down to a shoebox.</p></div></li>
+</ol></div>
+<div class="section"><h2>Questions to ask your kid instead of giving the answer</h2>
+<p>The fastest way to kill the learning is to fix it for them. These questions do more for a growing engineer than any answer would.</p>
+<ul class="checklist">
+<li>"What do you think is happening right now?"</li>
+<li>"If you were the electricity / the wheel / the lever, where would you get stuck?"</li>
+<li>"What's one thing you could change to test your idea?"</li>
+<li>"What did you learn, even though it didn't work yet?"</li>
+<li>"Which part worked exactly like you expected?"</li>
+</ul></div>
+<div class="section"><h2>The 6 most common failure causes (check these first)</h2>
+<table class="data"><tr><th>Symptom</th><th>Most likely cause</th></tr>
+<tr><td>Nothing lights up / nothing moves</td><td>Battery in backwards, or battery is dead</td></tr>
+<tr><td>Works, then stops after a few seconds</td><td>A loose connection that holds briefly, then slips</td></tr>
+<tr><td>Motor spins but nothing else moves</td><td>Gear or wheel isn't actually attached to the shaft</td></tr>
+<tr><td>Structure collapses under its own weight</td><td>Base is too light, or glue hasn't fully dried yet</td></tr>
+<tr><td>Works on the table, fails on the floor</td><td>Surface friction &mdash; carpet vs. tile changes everything for wheeled builds</td></tr>
+<tr><td>Worked yesterday, doesn't today</td><td>Battery has drained overnight &mdash; always the first thing to swap</td></tr>
+</table></div>
+<div class="section"><h2>Reframing "it's not working"</h2>
+<div class="callout"><strong>There is no such thing as a failed project, only an unfinished test</strong><p>Every "it doesn't work" is actually data: it tells you one way that definitely doesn't solve the problem, which narrows down what will.</p></div>
+<p>Real engineers call this iteration, and it's not a consolation prize for being wrong &mdash; it's literally how every working machine, from a bicycle to a rocket, got built. Say that out loud when a project doesn't work the first time: "Good, now we know that's not it."</p></div>
+<div class="section"><h2>When to step back vs. when to push through</h2>
+<div class="grid-2">
+<div class="card"><strong>Push through</strong><p>Your kid is still curious, just frustrated with one specific part. A short break + the question list above usually unlocks it.</p></div>
+<div class="card"><strong>Step back</strong><p>Your kid has stopped asking "why" and started just wanting it to be over. Save the project, try again tomorrow &mdash; fresh eyes fix more than force does.</p></div>
+</div></div>
+<div class="section"><h2>A troubleshooting worksheet you can reuse</h2>
+<p>Keep this pattern handy for any stuck project &mdash; write or say each line out loud, in order.</p>
+<ul class="checklist">
+<li>What I expected to happen:</li>
+<li>What actually happened:</li>
+<li>One thing that's different between the two:</li>
+<li>My guess at why:</li>
+<li>What I'm going to change to test that guess:</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Next time a build stalls, don't fix it — pull up this guide's 4-step loop and walk through it together out loud.</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Beginner's Guide to Electronics · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>The Beginner's Guide to Electronics</h1>
+    <p class="sub">Everything a first-timer needs to know before touching a battery, LED or motor — no textbook required.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>The 5 parts every circuit uses</h2>
+<div class="grid-2">
+<div class="card"><strong>Power source</strong><p>A battery (AA, AAA or a coin cell). It pushes electricity through the circuit.</p></div>
+<div class="card"><strong>Wire / conductor</strong><p>Copper wire or copper tape. It carries the electricity from one part to another.</p></div>
+<div class="card"><strong>Load</strong><p>The part that "does something" with the electricity: an LED, a motor, a buzzer.</p></div>
+<div class="card"><strong>Switch</strong><p>Opens or closes the path. No switch, no path, no electricity flowing.</p></div>
+</div>
+<p>Every single project in your Vault is some combination of these four things, wired a different way. Once your kid can name these four parts on sight, every new project gets easier to understand, not harder.</p></div>
+<div class="section"><h2>Reading a battery (so it never goes in backwards)</h2>
+<ol class="steps">
+<li><span class="step-num">1</span><div class="step-body"><strong>Find the flat end</strong><p>On an AA or AAA battery, the flat end is negative (&minus;) and the end with the small bump is positive (+).</p></div></li>
+<li><span class="step-num">2</span><div class="step-body"><strong>Check the battery holder</strong><p>Most holders have a tiny + and &minus; molded into the plastic right next to the spring. Match the bump to the +.</p></div></li>
+<li><span class="step-num">3</span><div class="step-body"><strong>For coin cells, look at the print</strong><p>Coin cells (like a CR2032) have the + symbol and the number printed on the flat, wide side. That side faces up/out.</p></div></li>
+<li><span class="step-num">4</span><div class="step-body"><strong>If nothing lights up, flip it</strong><p>Putting a battery in backwards won't break an LED project &mdash; it just won't light. Flipping it is always step one of troubleshooting.</p></div></li>
+</ol></div>
+<div class="section"><h2>LED basics (the part every beginner project uses)</h2>
+<p>An LED (light-emitting diode) only lets electricity flow one direction. Get it backwards and it simply won't light &mdash; it won't break.</p>
+<div class="callout"><strong>The legs tell you which way</strong><p>The longer leg is positive (+), the shorter leg is negative (&minus;). On a brand-new LED, that's the fastest way to tell.</p></div>
+<p>If both legs have been trimmed to the same length, look inside the plastic bulb: the bigger metal flag inside is the negative side.</p></div>
+<div class="section"><h2>Series vs. parallel &mdash; the one concept that unlocks everything</h2>
+<table class="data"><tr><th>Wiring</th><th>What happens</th><th>Used in</th></tr>
+<tr><td>Series (one after another)</td><td>Same current through every part; if one part fails, the whole chain stops</td><td>Simple Circuit Flashlight, old-style string lights</td></tr>
+<tr><td>Parallel (side by side)</td><td>Each part gets full power on its own; one failing doesn't stop the others</td><td>Parallel Circuit Fairy Jar, most household wiring</td></tr>
+</table>
+<p>A good "aha" test: build the same 2-LED circuit both ways and ask your kid to predict what happens if you unscrew one LED. In series, both go dark. In parallel, only one does.</p></div>
+<div class="section"><h2>Tools worth having in the electronics tray</h2>
+<ul class="checklist">
+<li>A small Phillips screwdriver for battery holders and motor mounts</li>
+<li>Wire strippers (or small scissors, carefully, for thin wire)</li>
+<li>Electrical tape or masking tape to hold connections in place</li>
+<li>A roll of copper tape &mdash; it works like wire but sticks flat to paper and cardboard</li>
+<li>A handful of spare coin batteries (CR2032) and AA batteries so a build never stalls for lack of power</li>
+</ul></div>
+<div class="section"><h2>Safety notes for grown-ups</h2>
+<div class="callout warn"><strong>Low voltage, still worth a few rules</strong><p>Everything in the Vault runs on battery power (1.5V&ndash;9V), which is not dangerous to touch. These three habits still matter.</p></div>
+<ul class="checklist">
+<li>Never connect a battery directly across a bare wire with nothing else in the circuit (a "short") &mdash; it drains fast and the wire can get hot</li>
+<li>Small coin batteries are a swallowing hazard for children under 4 &mdash; keep spares in a closed container</li>
+<li>Let a motor or buzzer that's been running stop before handling it &mdash; moving parts, not electricity, cause most small accidents</li>
+</ul></div>
+<div class="section"><h2>Three questions to ask before troubleshooting</h2>
+<p>Before assuming a project "doesn't work," walk through these in order &mdash; they solve the vast majority of first builds.</p>
+<ul class="checklist">
+<li>Is the battery facing the right way? (Flip it and try again.)</li>
+<li>Is every connection actually touching metal-to-metal, not just resting near it?</li>
+<li>Is the battery fresh? A battery that's been sitting in a drawer for years may simply be dead &mdash; test it in a different project first.</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Open your Main Project Library and pick anything from Beginner Builds — you now know enough to understand exactly why each wire goes where it goes.</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

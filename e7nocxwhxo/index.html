@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your Robotics Project Library · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Main Library</span>
+    <h1>Your Robotics Project Library</h1>
+    <p class="sub">The complete project library included with your purchase — organized into 8 categories, from your first build to advanced multi-part machines.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>How this library is organized</h2>
+<p>Your Vault is organized into 8 categories, from your very first build to advanced multi-part machines. Each project lists the core material and roughly how long it takes — almost everything uses things you already have at home or can grab for a couple of dollars.</p>
+<p>Start in <b>Beginner Builds</b>, work through the categories in any order that interests your kid, and save <b>Next-Level Challenges</b> for once the basics click.</p></div>
+<div class="section"><h2>1 &middot; Beginner Builds</h2><p>Your first 20 projects, already ordered from easiest to a little trickier.</p>
+<table class="data"><tr><th>#</th><th>Project</th><th>Core material</th><th>Time</th></tr>
+<tr><td>1</td><td>Balloon-Powered Car</td><td>Bottle cap wheels, balloon, straw</td><td>15 min</td></tr>
+<tr><td>2</td><td>Spinning Paper Fan</td><td>Cardboard, small motor, battery</td><td>15 min</td></tr>
+<tr><td>3</td><td>Simple Circuit Flashlight</td><td>LED, coin battery, foil</td><td>10 min</td></tr>
+<tr><td>4</td><td>Rubber Band Catapult</td><td>Popsicle sticks, rubber bands</td><td>15 min</td></tr>
+<tr><td>5</td><td>Paper Cup Walkie-Talkie</td><td>2 cups, string</td><td>10 min</td></tr>
+<tr><td>6</td><td>Magnetic Fishing Game</td><td>Magnet, paperclips, string</td><td>15 min</td></tr>
+<tr><td>7</td><td>Mini Wind Turbine</td><td>Straws, cardboard, small motor</td><td>20 min</td></tr>
+<tr><td>8</td><td>Marble Maze Box</td><td>Shoebox, straws, marble</td><td>20 min</td></tr>
+<tr><td>9</td><td>Pop-Up Greeting Card Mechanism</td><td>Paper, brass fasteners</td><td>15 min</td></tr>
+<tr><td>10</td><td>Simple Pulley Lift</td><td>Spool, string, small cup</td><td>20 min</td></tr>
+<tr><td>11</td><td>Battery-Powered Buzzer</td><td>Buzzer, battery, switch</td><td>10 min</td></tr>
+<tr><td>12</td><td>Cardboard Periscope</td><td>Cardboard tube, 2 mirrors</td><td>20 min</td></tr>
+<tr><td>13</td><td>Rolling Can Robot Face</td><td>Can, googly eyes, motor</td><td>20 min</td></tr>
+<tr><td>14</td><td>Water Bottle Sprinkler</td><td>Bottle, nail, hose</td><td>15 min</td></tr>
+<tr><td>15</td><td>Simple Seesaw Balance</td><td>Ruler, pencil, coins</td><td>10 min</td></tr>
+<tr><td>16</td><td>Paper Plate Spinner Top</td><td>Paper plate, marble, glue</td><td>15 min</td></tr>
+<tr><td>17</td><td>Mini Trebuchet</td><td>Popsicle sticks, spoon, weight</td><td>25 min</td></tr>
+<tr><td>18</td><td>Light-Up Greeting Card</td><td>LED, copper tape, battery</td><td>20 min</td></tr>
+<tr><td>19</td><td>Cardboard Robot Arm (1-joint)</td><td>Cardboard, brass fastener, string</td><td>25 min</td></tr>
+<tr><td>20</td><td>Switch-Controlled Fan</td><td>Small motor, switch, propeller</td><td>20 min</td></tr>
+</table></div>
+<div class="section"><h2>2 &middot; Motorized Vehicles</h2><p>Gearing, steering and balance — the car/robot category, leveled up.</p>
+<ul class="flat-list two-col">
+<li><b>1.</b> Two-Motor Steerable Car (independent left/right wheels)</li>
+<li><b>2.</b> Gear-Reduction Climbing Buggy</li>
+<li><b>3.</b> Self-Righting Tumble Bot</li>
+<li><b>4.</b> Line-Following Cart (uses a dark-tape track)</li>
+<li><b>5.</b> Rubber-Band Drag Racer (tuned for distance)</li>
+<li><b>6.</b> Four-Wheel All-Terrain Chassis</li>
+<li><b>7.</b> Reverse-and-Turn Bumper Car</li>
+<li><b>8.</b> Pull-Back Flywheel Racer</li>
+<li><b>9.</b> Caterpillar-Track Mini Tank</li>
+<li><b>10.</b> Two-Speed Gearbox Buggy</li>
+</ul></div>
+<div class="section"><h2>3 &middot; Sensors & Automation</h2><p>Projects that react to light, touch or sound on their own.</p>
+<ul class="flat-list two-col">
+<li><b>1.</b> Light-Activated Night Light</li>
+<li><b>2.</b> Clap-Activated Switch</li>
+<li><b>3.</b> Touch-Sensitive Alarm</li>
+<li><b>4.</b> Auto-Stop Bumper Sensor</li>
+<li><b>5.</b> Shadow-Triggered Door Chime</li>
+<li><b>6.</b> Tilt-Sensor Spinning Top</li>
+<li><b>7.</b> Timer-Controlled Nightlight</li>
+<li><b>8.</b> Water-Level Alarm</li>
+<li><b>9.</b> Motion-Triggered Fan</li>
+<li><b>10.</b> Two-Input Logic Gate Demo (AND switch)</li>
+</ul></div>
+<div class="section"><h2>4 &middot; Simple Machines</h2><p>Levers, pulleys and gears working together, not alone.</p>
+<ul class="flat-list two-col">
+<li><b>1.</b> Compound Pulley Lift (2x mechanical advantage)</li>
+<li><b>2.</b> Rack-and-Pinion Elevator</li>
+<li><b>3.</b> Multi-Gear Train Display</li>
+<li><b>4.</b> Counterweight Drawbridge</li>
+<li><b>5.</b> Wheel-and-Axle Crane</li>
+<li><b>6.</b> Cam-Driven Hammer Toy</li>
+<li><b>7.</b> Screw-Jack Mini Press</li>
+<li><b>8.</b> Lever-Balance Scale (with calibrated weights)</li>
+<li><b>9.</b> Ratchet Mechanism Toy</li>
+<li><b>10.</b> Belt-Drive Conveyor (two-pulley)</li>
+</ul></div>
+<div class="section"><h2>5 &middot; Water & Air Power</h2><p>Pressure and flow instead of electricity.</p>
+<ul class="flat-list two-col">
+<li><b>1.</b> Dual-Syringe Hydraulic Claw</li>
+<li><b>2.</b> Water Wheel Generator Toy</li>
+<li><b>3.</b> Air-Pressure Rocket Launcher v2 (longer range)</li>
+<li><b>4.</b> Hovercraft on a Balloon</li>
+<li><b>5.</b> Pneumatic Robot Finger</li>
+<li><b>6.</b> Water-Powered Mini Turbine</li>
+<li><b>7.</b> Vacuum Suction Lifter</li>
+<li><b>8.</b> Bernoulli Ball Floater</li>
+<li><b>9.</b> Multi-Syringe Robot Arm (3 joints)</li>
+<li><b>10.</b> Air-Cannon Ping-Pong Launcher</li>
+</ul></div>
+<div class="section"><h2>6 &middot; Lights & Sound</h2><p>Combining circuits for a bigger “wow” moment.</p>
+<ul class="flat-list two-col">
+<li><b>1.</b> Multi-LED Sequencer Display</li>
+<li><b>2.</b> Simple Piezo Alarm Siren</li>
+<li><b>3.</b> Color-Changing Night Light</li>
+<li><b>4.</b> Parallel-Circuit Light Box</li>
+<li><b>5.</b> Theremin-Style Pitch Toy</li>
+<li><b>6.</b> Blinking Robot Eyes</li>
+<li><b>7.</b> Mini Light Show Panel (4 LEDs, 2 switches)</li>
+<li><b>8.</b> Sound-Reactive LED Strip</li>
+<li><b>9.</b> Morse Code Flasher</li>
+<li><b>10.</b> Series-vs-Parallel Circuit Demo Board</li>
+</ul></div>
+<div class="section"><h2>7 &middot; Beginner Circuits & Lights</h2><p>Where electronics actually starts: one wire, one light, one win.</p>
+<table class="data"><tr><th>#</th><th>Project</th><th>Core material</th><th>Time</th></tr>
+<tr><td>1</td><td>Lemon Battery Tester</td><td>Lemon, zinc + copper strips, LED</td><td>15 min</td></tr>
+<tr><td>2</td><td>Series Circuit Nightlight</td><td>2 LEDs, coin battery, tape</td><td>10 min</td></tr>
+<tr><td>3</td><td>Parallel Circuit Fairy Jar</td><td>Jar, 3 LEDs, battery pack</td><td>20 min</td></tr>
+<tr><td>4</td><td>Reed Switch Door Alarm</td><td>Reed switch, magnet, buzzer</td><td>20 min</td></tr>
+<tr><td>5</td><td>Potato Clock Circuit</td><td>Potato, zinc/copper electrodes, digital clock</td><td>15 min</td></tr>
+<tr><td>6</td><td>Simple Dimmer Switch</td><td>Pencil-graphite resistor, LED, battery</td><td>15 min</td></tr>
+<tr><td>7</td><td>Two-Way Light Switch</td><td>2 switches, 1 LED, wire</td><td>20 min</td></tr>
+<tr><td>8</td><td>Glow-in-the-Dark Jar Lamp</td><td>Glow powder, jar, UV LED</td><td>15 min</td></tr>
+<tr><td>9</td><td>Mini Traffic Light</td><td>3 LEDs (red/yellow/green), switch</td><td>20 min</td></tr>
+<tr><td>10</td><td>Static Electricity Balloon Light</td><td>Balloon, fluorescent tube (demo only)</td><td>10 min</td></tr>
+<tr><td>11</td><td>Simple Electromagnet</td><td>Nail, copper wire, battery</td><td>15 min</td></tr>
+<tr><td>12</td><td>Electromagnetic Crane</td><td>Electromagnet, cardboard arm, paperclips</td><td>25 min</td></tr>
+<tr><td>13</td><td>Short-Circuit Safety Demo</td><td>Battery, wire, fuse wire (adult supervised)</td><td>15 min</td></tr>
+<tr><td>14</td><td>LED Name Badge</td><td>LEDs, battery, cardboard, copper tape</td><td>20 min</td></tr>
+<tr><td>15</td><td>Simple Morse Code Buzzer</td><td>Buzzer, push button, battery</td><td>15 min</td></tr>
+</table></div>
+<div class="section"><h2>8 &middot; Household Robots & Gadgets</h2><p>Turning things you already have into a small machine.</p>
+<table class="data"><tr><th>#</th><th>Project</th><th>Core material</th><th>Time</th></tr>
+<tr><td>1</td><td>Shoebox Automatic Pet Feeder</td><td>Shoebox, servo motor, string</td><td>25 min</td></tr>
+<tr><td>2</td><td>Sock-Sorting Robot Arm</td><td>Cardboard arm, syringe hydraulics</td><td>25 min</td></tr>
+<tr><td>3</td><td>Mini Laundry Hamper Sensor Light</td><td>Light sensor, LED, battery</td><td>15 min</td></tr>
+<tr><td>4</td><td>Toothbrush Vibrobot</td><td>Toothbrush head, small motor, battery, googly eyes</td><td>15 min</td></tr>
+<tr><td>5</td><td>Automatic Plant Waterer (gravity drip)</td><td>Bottle, cotton string, pot</td><td>15 min</td></tr>
+<tr><td>6</td><td>Desk Organizer with Hidden Compartment</td><td>Cardboard, hinge, magnet latch</td><td>20 min</td></tr>
+<tr><td>7</td><td>Mini Vacuum Cleaner</td><td>PET bottle, small motor, flexible tube</td><td>20 min</td></tr>
+<tr><td>8</td><td>Automatic Door Closer</td><td>Rubber band, hinge, hook</td><td>15 min</td></tr>
+<tr><td>9</td><td>Pencil-Shaving Sweeper Bot</td><td>Small motor, brush head, wheels</td><td>20 min</td></tr>
+<tr><td>10</td><td>Remote Light Switch Flicker</td><td>Servo motor, popsicle stick arm, remote button</td><td>25 min</td></tr>
+<tr><td>11</td><td>DIY Paper Shredder (hand-crank)</td><td>Cardboard, two geared rollers</td><td>25 min</td></tr>
+<tr><td>12</td><td>Mini Conveyor Sorting Line</td><td>Belt loop, motor, 2 bins</td><td>25 min</td></tr>
+<tr><td>13</td><td>Automatic Curtain Opener</td><td>String, small motor, pulley</td><td>25 min</td></tr>
+<tr><td>14</td><td>Coin Sorting Chute</td><td>Cardboard ramp, graduated slots</td><td>15 min</td></tr>
+<tr><td>15</td><td>Self-Watering Herb Garden Box</td><td>Wicking fabric, container, soil</td><td>20 min</td></tr>
+</table></div>
+<div class="section"><h2>How to get the most out of the Vault</h2>
+<ul class="checklist">
+<li>Pick ONE project at a time — finishing beats starting five half-done builds.</li>
+<li>Keep a small "parts box" (motors, batteries, LEDs, string, tape) so you're not hunting for materials every time.</li>
+<li>Let your kid choose the next project from the category they just enjoyed — interest beats a fixed order.</li>
+<li>Take a photo of each finished build before taking it apart for the next one — it becomes a visual log of progress.</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Open Beginner Builds and pick Project 1 tonight. If you want a guided day-by-day order instead, check your Day-One Jumpstart Pack (if you added it).</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

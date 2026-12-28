@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Materials &amp; Tools Shopping Guide · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>Materials &amp; Tools Shopping Guide</h1>
+    <p class="sub">Exactly what to buy, what you already own, and where to get it without overspending.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>The core kit (covers most of the Vault)</h2>
+<p>You don't need a store-bought robotics kit. These items alone unlock the large majority of projects in your library.</p>
+<table class="data"><tr><th>Item</th><th>Where to get it</th><th>Approx. cost</th></tr>
+<tr><td>Small DC hobby motors (3V&ndash;6V)</td><td>Hardware store or online, pack of 5&ndash;10</td><td>$6&ndash;$10</td></tr>
+<tr><td>AA/AAA battery holders (1&ndash;4 cell)</td><td>Hardware store electronics aisle</td><td>$3&ndash;$6</td></tr>
+<tr><td>Coin cell batteries (CR2032)</td><td>Any pharmacy or supermarket</td><td>$1&ndash;$3 each</td></tr>
+<tr><td>Assorted LEDs</td><td>Online, pack of 20+</td><td>$4&ndash;$7</td></tr>
+<tr><td>Copper tape</td><td>Craft store or online</td><td>$5&ndash;$8 a roll</td></tr>
+<tr><td>Small push-button switches</td><td>Hardware store or online</td><td>$3&ndash;$5 for a pack</td></tr>
+<tr><td>Small piezo buzzer</td><td>Online, pack of 5</td><td>$3&ndash;$5</td></tr>
+</table></div>
+<div class="section"><h2>Things you already have at home</h2>
+<p>About half of every project uses household items that would otherwise be thrown out.</p>
+<div class="grid-2">
+<div class="card"><strong>Cardboard</strong><p>Cereal boxes, shoeboxes, shipping boxes &mdash; the single most-used material in the Vault.</p></div>
+<div class="card"><strong>Bottle caps &amp; straws</strong><p>Wheels, axles and tubing for dozens of car and machine builds.</p></div>
+<div class="card"><strong>Popsicle sticks</strong><p>Catapults, levers, structural frames. Buy a bag if you don't save them.</p></div>
+<div class="card"><strong>Rubber bands</strong><p>Stored energy for launchers, drag racers and simple motors.</p></div>
+<div class="card"><strong>Paper plates &amp; cups</strong><p>Spinners, walkie-talkies, wheels, housings.</p></div>
+<div class="card"><strong>Brass fasteners (paper clips too)</strong><p>Rotating joints for every robot-arm style project.</p></div>
+</div></div>
+<div class="section"><h2>The tool tray</h2>
+<ol class="steps">
+<li><span class="step-num">1</span><div class="step-body"><strong>Scissors + a cutting mat</strong><p>For cardboard and paper. A butter knife works for scoring fold lines.</p></div></li>
+<li><span class="step-num">2</span><div class="step-body"><strong>Hot glue gun (low-temp, kid-safe models exist)</strong><p>Faster and stronger than tape for most cardboard joints.</p></div></li>
+<li><span class="step-num">3</span><div class="step-body"><strong>Masking tape &amp; clear tape</strong><p>For quick holds while glue dries, and for anything that needs to come apart again.</p></div></li>
+<li><span class="step-num">4</span><div class="step-body"><strong>A small Phillips screwdriver</strong><p>Battery holders and any pre-made motor mounts use tiny screws.</p></div></li>
+</ol></div>
+<div class="section"><h2>Buying smart: what to get in bulk vs. one at a time</h2>
+<table class="data"><tr><th>Buy in bulk (you'll use many)</th><th>Buy one at a time (test first)</th></tr>
+<tr><td>AA batteries, LEDs, rubber bands, popsicle sticks</td><td>Specialty motors, sensors, anything over $5 a unit</td></tr>
+<tr><td>Copper tape, brass fasteners, straws</td><td>Pre-made chassis kits &mdash; most projects don't need one</td></tr>
+</table>
+<div class="callout"><strong>Rule of thumb</strong><p>If a part shows up in 3+ projects on your list, buy a pack of it now. If it only shows up once, wait until you're actually building that project.</p></div></div>
+<div class="section"><h2>Storage that actually gets used</h2>
+<ul class="checklist">
+<li>One clear bin for "raw materials" (cardboard, bottle caps, sticks) &mdash; label it so cardboard doesn't get recycled by accident</li>
+<li>A small parts organizer (fishing tackle box works great) for batteries, LEDs, motors, switches</li>
+<li>A "finished builds" shelf, even a small one &mdash; kids are far more likely to keep building when they can see what they already made</li>
+<li>A folder (or this file!) with the project list so you're never starting from a blank page</li>
+</ul></div>
+<div class="section"><h2>Where to buy without overspending</h2>
+<div class="grid-2">
+<div class="card"><strong>Dollar / variety stores</strong><p>Batteries, tape, rubber bands, paper plates &mdash; often cheaper than a hardware store for basics.</p></div>
+<div class="card"><strong>Hardware store electronics aisle</strong><p>Motors, switches, wire &mdash; usually sold individually so you can buy exactly what you need.</p></div>
+<div class="card"><strong>Craft store</strong><p>Copper tape, brass fasteners, popsicle sticks, glue guns.</p></div>
+<div class="card"><strong>Recycling bin</strong><p>Cardboard, bottle caps, plastic containers &mdash; free, and it's where most projects start.</p></div>
+</div></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Build your core kit from the table above, then open your Main Project Library and start with whatever uses materials you already have.</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

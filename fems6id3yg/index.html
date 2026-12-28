@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>27 Card Tricks Explained · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>27 Card Tricks Explained</h1>
+    <p class="sub">From the easiest first trick to real sleight-of-hand and math-based prediction tricks — one standard deck, no gimmicks required.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>What you need</h2><p>Any standard deck of playing cards. That's it — every trick below uses a regular deck, no gimmicked cards required unless noted.</p></div>
+<div class="section"><h2>How to practice</h2><ol class="steps"><li><span class="step-num">1</span><div class="step-body"><strong>Learn the secret slowly</strong><p>Go through the move in slow motion first, with no audience, until your hands know it without thinking.</p></div></li><li><span class="step-num">2</span><div class="step-body"><strong>Practice the patter</strong><p>What you say matters as much as what your hands do — it directs attention away from the secret move.</p></div></li><li><span class="step-num">3</span><div class="step-body"><strong>Perform for one person first</strong><p>A single spectator is easier to manage and misdirect than a group — build confidence there first.</p></div></li></ol></div>
+<div class="section"><h2>Easiest to learn (start here)</h2><ul class="flat-list two-col">
+<li><b>1.</b> The Key Card trick — secretly glimpse the bottom card, have the deck cut and shuffled, then find any chosen card sitting right next to your key card</li>
+<li><b>2.</b> The 21 Card Trick — deal into three piles of 7 three times, always keeping the chosen card's pile in the middle, to land it in the exact 11th position</li>
+<li><b>3.</b> The Four Burros (Any Card to Any Number) using a pre-counted and secretly peeked-at deck</li>
+<li><b>4.</b> The Spelling Trick — arrange cards beforehand so spelling a card's name out loud lands exactly on that card</li>
+<li><b>5.</b> The Magician's Choice (Equivoque) — always end up "freely selecting" the one card you secretly planned</li>
+</ul></div>
+<div class="section"><h2>Classic Sleight-of-Hand Moves</h2><ul class="flat-list two-col">
+<li><b>6.</b> The Double Lift — show the second card from the top while appearing to show only the very top card</li>
+<li><b>7.</b> The False Riffle Shuffle — shuffle so it looks random but the whole deck's order never changes</li>
+<li><b>8.</b> The Glide — secretly slide back the bottom card so a different one appears to be dealt</li>
+<li><b>9.</b> The Top Card Force — flip through the deck so a spectator always stops exactly on your chosen card</li>
+<li><b>10.</b> The Classic Palm — secretly hold a card hidden in your palm while your hand still looks empty</li>
+<li><b>11.</b> The Elevator/Rising Card — make a chosen card visibly rise up out of the deck using a hidden thread</li>
+</ul></div>
+<div class="section"><h2>Prediction Tricks</h2><ul class="flat-list two-col">
+<li><b>12.</b> Seal a prediction in an envelope before the trick starts, then force the matching card using equivoque</li>
+<li><b>13.</b> Use a one-ahead system: write your "prediction" only after secretly seeing the real chosen card</li>
+<li><b>14.</b> The Invisible Deck — a specially pre-arranged deck lets you instantly "predict" any freely named card</li>
+<li><b>15.</b> The Out-of-this-World trick — a spectator sorts red and black cards blindly, somehow getting them all correct</li>
+<li><b>16.</b> The Four Aces Production — secretly stack all four aces on top before the show, then "magically" deal them out</li>
+</ul></div>
+<div class="section"><h2>Math-Based Card Tricks</h2><ul class="flat-list two-col">
+<li><b>17.</b> The 9-Card Problem — three rows of three cards, where a spectator's secret choice is found using simple row/column math</li>
+<li><b>18.</b> The Card Value Addition Trick — have a spectator add numbers from cards in a sequence that always points to a pre-set result</li>
+<li><b>19.</b> The Gilbreath Principle — a special shuffle pattern that keeps a hidden color/suit order even after "random" cuts</li>
+<li><b>20.</b> The Fibonacci Card Force — using a counting pattern that always lands on the same final card regardless of starting point</li>
+<li><b>21.</b> The 1089 Card Trick — a spectator's "random" subtraction and addition always arrives at the same card you predicted</li>
+</ul></div>
+<div class="section"><h2>Showmanship & Performance Card Tricks</h2><ul class="flat-list two-col">
+<li><b>22.</b> The Ambitious Card — a signed card repeatedly returns to the top of the deck no matter where it's placed</li>
+<li><b>23.</b> The Card Through Handkerchief — make a selected card visibly pass through solid fabric using a hidden slit</li>
+<li><b>24.</b> The Color-Changing Deck — flip through the deck and have the entire back color appear to change instantly</li>
+<li><b>25.</b> The Card to Pocket — secretly palm a signed card and produce it from your own pocket moments later</li>
+<li><b>26.</b> The Spectator Cuts the Aces — a pre-arranged deck lets any "random" cut always land exactly on an ace</li>
+<li><b>27.</b> The Sandwich Trick — a chosen card mysteriously appears trapped between two black (or two red) cards</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Start with the Key Card trick in 'Easiest to learn' and practice it 10 times before trying anything else on this list.</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>

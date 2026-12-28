@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>50 Jokes Every Kid Engineer Needs · RoboCraft Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root {
+  --bg:          #FAFAF7;
+  --paper:       #FFFFFF;
+  --ink:         #181825;
+  --ink-soft:    #4A4A58;
+  --accent:      #E6342C;
+  --accent-dark: #C72A21;
+  --line:        #E4E1D8;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1,h2,h3 { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.header { text-align: center; margin-bottom: 48px; }
+.tipo { display: inline-block; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 14px; border-radius: 99px; margin-bottom: 16px; }
+.header h1 { font-size: clamp(22px, 5vw, 32px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.header .sub { font-size: 17px; color: var(--ink-soft); max-width: 580px; margin: 0 auto; }
+.divider { width: 48px; height: 3px; background: var(--accent); border-radius: 2px; margin: 24px auto 0; }
+.section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 24px; margin-bottom: 20px; }
+.section h2 { font-size: 18px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section > p { color: var(--ink-soft); margin-bottom: 12px; }
+.section > p:last-child { margin-bottom: 0; }
+.steps { list-style: none; }
+.steps li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
+.steps li:last-child { margin-bottom: 0; }
+.step-num { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; font-family:'Fredoka',sans-serif; }
+.step-body { flex: 1; }
+.step-body strong { display: block; color: var(--ink); margin-bottom: 4px; }
+.step-body p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.checklist { list-style: none; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 15px; color: var(--ink); }
+.checklist li:last-child { margin-bottom: 0; }
+.checklist li::before { content: '\2713'; flex-shrink: 0; color: var(--accent); font-weight: 700; margin-top: 1px; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { background: var(--accent); color: var(--paper); padding: 10px 12px; text-align: left; font-weight: 600; font-family:'Fredoka',sans-serif; }
+table.data td { padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+table.data tr:last-child td { border-bottom: none; }
+table.data tr:nth-child(even) td { background: var(--bg); }
+.callout { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 10px 10px 0; padding: 14px 16px; margin: 16px 0; }
+.callout.warn { border-color: #F2B347; }
+.callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.callout p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-2 .card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.grid-2 .card strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 15px; }
+.grid-2 .card p { font-size: 13px; color: var(--ink-soft); margin: 0; }
+.list-cat { padding: 6px 0 ; margin-bottom: 4px; }
+.cat-title { font-size: 15px; font-weight: 700; color: var(--accent-dark); margin: 18px 0 8px; }
+.cat-title:first-child { margin-top: 0; }
+.flat-list { list-style: none; columns: 1; }
+.flat-list li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.flat-list li b { color: var(--accent); margin-right: 6px; }
+@media(min-width:620px) { .flat-list.two-col { columns: 2; column-gap: 28px; } .flat-list.two-col li { break-inside: avoid; } }
+.next-step { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 28px 24px; text-align: center; margin-top: 32px; }
+.next-step h2 { font-size: 20px; margin-bottom: 10px; color: #fff; }
+.next-step p { font-size: 15px; opacity: .9; margin: 0; }
+.foot { text-align: center; margin-top: 32px; font-size: 12px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 20px; }
+.diploma { border: 3px solid var(--accent); border-radius: 14px; padding: 28px 22px; text-align: center; background: linear-gradient(180deg,#fff,#FFF8F0); margin-bottom: 16px; }
+.diploma .d-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); font-weight: 800; margin-bottom: 6px; }
+.diploma h3 { font-size: 22px; margin-bottom: 14px; }
+.diploma .d-line { border-bottom: 2px dotted var(--line); padding: 10px 6px; margin: 10px 0; color: var(--ink-soft); font-size: 13px; text-align: left; }
+.diploma .d-seal { width: 54px; height: 54px; border-radius: 50%; background: var(--secondary,#F2B347); margin: 10px auto 0; display:flex; align-items:center; justify-content:center; font-size:22px; }
+@media (max-width: 520px) {
+  .section { padding: 20px 16px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  table.data { font-size: 12px; }
+  table.data th, table.data td { padding: 8px; }
+}
+@media (max-width: 380px) {
+  .header h1 { font-size: 20px; }
+  .step-num { width: 28px; height: 28px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus Guide</span>
+    <h1>50 Jokes Every Kid Engineer Needs</h1>
+    <p class="sub">Robot, science and everyday jokes to keep build sessions light — perfect for a laugh break between projects.</p>
+    <div class="divider"></div>
+  </div>
+<div class="section"><h2>How to use this list</h2><p>One joke before or after a build keeps the mood light, especially after a project that didn't work the first try. A laugh resets frustration faster than almost anything else.</p></div>
+<div class="section"><h2>Robot Jokes</h2><ul class="flat-list two-col">
+<li><b>1.</b> Why did the robot go on a diet? It had a byte problem.</li>
+<li><b>2.</b> What do you call a robot who always takes the long way? R2-Detour.</li>
+<li><b>3.</b> Why was the robot so tired after the party? It had a hard drive home.</li>
+<li><b>4.</b> What's a robot's favorite snack? Computer chips.</li>
+<li><b>5.</b> Why did the robot cross the playground? To get to the other slide.</li>
+<li><b>6.</b> How do robots eat their food? One byte at a time.</li>
+<li><b>7.</b> What do you call a robot that sings? A-Doo-Tron.</li>
+<li><b>8.</b> Why did the robot get a parking ticket? It left its circuits running.</li>
+<li><b>9.</b> What did the robot say when it finished its chores? "Task completed, beep boop!"</li>
+<li><b>10.</b> Why don't robots ever panic? They always keep their cool processors.</li>
+</ul></div>
+<div class="section"><h2>Electricity & Circuit Jokes</h2><ul class="flat-list two-col">
+<li><b>11.</b> Why did the battery go to school? To get charged up.</li>
+<li><b>12.</b> What did one wire say to the other? "You're shocking!"</li>
+<li><b>13.</b> Why was the electrician always calm? Because he had great circuit control.</li>
+<li><b>14.</b> What do you call electricity that tells jokes? A current events comedian.</li>
+<li><b>15.</b> Why did the light bulb fail the test? It wasn't that bright.</li>
+<li><b>16.</b> What's an electron's favorite dance? The Spark.</li>
+<li><b>17.</b> Why did the switch feel left out? It never got turned on to anything.</li>
+<li><b>18.</b> How does a battery introduce itself? "I'm positive we'll be great friends."</li>
+<li><b>19.</b> Why did the circuit get in trouble? It kept short-cutting its homework.</li>
+<li><b>20.</b> What do you call a sad battery? Low-spirited.</li>
+</ul></div>
+<div class="section"><h2>Science & Machines</h2><ul class="flat-list two-col">
+<li><b>21.</b> Why don't scientists trust atoms? Because they make up everything.</li>
+<li><b>22.</b> What did the gear say to the other gear? "I mesh with you."</li>
+<li><b>23.</b> Why did the pulley break up with the lever? It felt too much tension.</li>
+<li><b>24.</b> What's a machine's favorite type of music? Heavy metal.</li>
+<li><b>25.</b> Why was the scale always so balanced? It had a lot of equilibrium.</li>
+<li><b>26.</b> What do you call a dinosaur that builds things? A Tyrannosaurus Wrecks... then fixes it.</li>
+<li><b>27.</b> Why did the magnet get so many friends? It was very attractive.</li>
+<li><b>28.</b> What did the inventor say when their idea finally worked? "Eureka, it's not a fluke-a!"</li>
+<li><b>29.</b> Why did the ramp feel proud? It always helped others reach new heights.</li>
+<li><b>30.</b> What do you call two robots doing science together? A lab-oratory partnership.</li>
+</ul></div>
+<div class="section"><h2>School & Everyday Life</h2><ul class="flat-list two-col">
+<li><b>31.</b> What do you call a bear with no teeth? A gummy bear.</li>
+<li><b>32.</b> Why did the kid bring a ladder to school? Because it was a high school.</li>
+<li><b>33.</b> What do you call a fish with no eyes? A fsh.</li>
+<li><b>34.</b> Why did the math book look so sad? It had too many problems.</li>
+<li><b>35.</b> What do you call a sleeping dinosaur? A dino-snore.</li>
+<li><b>36.</b> Why did the kid eat his homework? Because the teacher said it was a piece of cake.</li>
+<li><b>37.</b> What's the best time to go to the dentist? Tooth-hurty.</li>
+<li><b>38.</b> Why did the backpack go to the doctor? It had too much stuff weighing it down.</li>
+<li><b>39.</b> What do you call a pile of kittens? A meow-ntain.</li>
+<li><b>40.</b> Why did the kid bring string to school? To tie up loose ends on a project.</li>
+</ul></div>
+<div class="section"><h2>Animals & Fun</h2><ul class="flat-list two-col">
+<li><b>41.</b> Why don't elephants use computers? They're afraid of the mouse.</li>
+<li><b>42.</b> What do you call a cow with no legs? Ground beef.</li>
+<li><b>43.</b> Why did the chicken join a band? Because it had the drumsticks.</li>
+<li><b>44.</b> What do you call a dog that does magic tricks? A labracadabrador.</li>
+<li><b>45.</b> Why don't oysters share? Because they're shellfish.</li>
+<li><b>46.</b> What do you call an alligator in a vest? An investigator.</li>
+<li><b>47.</b> Why did the bee get married? Because it found its honey.</li>
+<li><b>48.</b> What do you call a bear in the rain? A drizzly bear.</li>
+<li><b>49.</b> Why did the spider go to the computer? To check its web-site.</li>
+<li><b>50.</b> What do you call a fish that can fix machines? A mechani-carp.</li>
+</ul></div>
+  <div class="next-step">
+    <h2>Next step</h2>
+    <p>Tell one joke out loud before your next build — it's the fastest way to turn 'ugh, it's not working' back into 'let's try again.'</p>
+  </div>
+  <div class="foot">RoboCraft Kids &middot; Solo para uso personal &middot; Prohibida la reventa o redistribución</div>
+</div>
+</body>
+</html>
